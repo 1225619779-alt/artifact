@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this review artifact, please cite the accompanying manuscript and this repository."
+title: "Safeguarded Scheduling of Resource-Constrained Defense Actions with a Consequence Surrogate: A Grid Scale-Up Case Study"
+version: "0.1.0-review"
+type: software
+authors:
+  - family-names: "REPLACE"
+    given-names: "AUTHOR LIST"
+    affiliation: "Replace before release"
+repository-code: "https://github.com/REPLACE/REPLACE"
+abstract: >-
+  Review artifact for the TPWRS submission studying safeguarded scheduling of
+  resource-constrained defense actions under a controlled 14-bus to 39-bus
+  scale-up case study.
+keywords:
+  - power system cybersecurity
+  - false data injection
+  - moving target defense
+  - resource-constrained scheduling
+  - grid scale-up
+license: "Proprietary"
